@@ -2,7 +2,7 @@ from passenger import PassengerAccount
 from driver import DriverAccount
 from standard_ride import StandardRide
 from premium_ride import PremiumRide
-from ride_dispatcher import RideDispatcher
+from dispatcher import RideDispatcher
 
 if __name__ == "__main__":
 

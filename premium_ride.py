@@ -2,7 +2,7 @@ from base_ride import Ride
 
 class PremiumRide(Ride):
     def __init__(self, distance_km, snack):
-        super().__init__(distance_km, is completed=True)
+        super().__init__(distance_km, is_completed=True)
         self.__complimentary_snack = snack
         self.__premium_base_rate = 15.0
 
