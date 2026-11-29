@@ -19,19 +19,3 @@ class DriverAccount:
         # TODO: Return a string showing the driver's current average rating and total trips
         return f"Driver: {self.name}, Average Rating: {self.__rating:.2f}, Total Trips: {self.__total_trips}"
 
-
-if __name__ == "__main__":
-    driver = DriverAccount("John Doe", "ABC-1234")
-    print(driver.get_rating_info())
-
-    driver.add_rating(4.0)
-    print(driver.get_rating_info())
-
-    driver.add_rating(5.0)
-    print(driver.get_rating_info())
-
-    try:
-        driver.add_rating(6.0)
-    except ValueError as e:
-        print(f"Caught expected error: {e}")
-

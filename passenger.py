@@ -14,8 +14,5 @@ class PassengerAccount:
         if fare_amount > self.__wallet_balance:
             raise ValueError("Insufficient funds! Please top up.")
         self.__wallet_balance -= fare_amount
-        print(f" Remaining balance: {self.__wallet_balance}")
+        print(f"\n**Remaining balance for {self.name}: {self.__wallet_balance}**\n")
 
-p1 = PassengerAccount("Reign")
-p1.top_up_wallet(-100)
-p1.pay_for_ride(20)
