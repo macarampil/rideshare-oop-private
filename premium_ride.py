@@ -10,7 +10,7 @@ class PremiumRide(Ride):
         return self.__premium_base_rate + (self.distance_km * 3.00)
 
     def start_ride(self):
-        print("Starting Premium Ride. Enjoy your snack!")
+        print("\n------------\nStarting Premium Ride.... Enjoy your snack!")
 
     def complete_ride(self):
         print(f"\n=== VIP RECEIPT ===\nFare: Php {self.calculate_fare():.2f}")

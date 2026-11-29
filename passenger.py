@@ -14,5 +14,5 @@ class PassengerAccount:
         if fare_amount > self.__wallet_balance:
             raise ValueError("Insufficient funds! Please top up.")
         self.__wallet_balance -= fare_amount
-        print(f"\n**Remaining balance for {self.name}: {self.__wallet_balance}**\n")
+        print(f"\n**Remaining balance for {self.name}: PHP {self.__wallet_balance}**\n")
 

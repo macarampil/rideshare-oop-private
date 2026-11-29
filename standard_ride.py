@@ -10,8 +10,8 @@ class StandardRide(Ride):
         return self.__base_rate + (self.distance_km * 1.50)
 
     def start_ride(self):
-        print(f"Starting Standard Ride for {self.distance_km} km.")
+        print(f"\nStarting Standard Ride for {self.distance_km} km...")
 
     def complete_ride(self):
-        print("\n=== STANDARD RECEIPT ===")
-        print(f"Fare: Php{self.calculate_fare():.2f}")
+        print("=== STANDARD RECEIPT ===")
+        print(f"Fare: Php{self.calculate_fare():.2f}\n")
