@@ -24,8 +24,8 @@ if __name__ == "__main__":
     NormalRide2 = StandardRide(10)
 
     # Create PremiumRide objects
-    PremiumRide1 = PremiumRide(8, "Burger")
-    PremiumRide2 = PremiumRide(15, "Fries")
+    PremiumRide1 = PremiumRide(8, "Dubai Chewy Cookie")
+    PremiumRide2 = PremiumRide(15, "Ilocos Empanada")
 
     # Store all rides in one mixed list
     friday_night_queue = [NormalRide1, NormalRide2, PremiumRide1, PremiumRide2]
