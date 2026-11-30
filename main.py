@@ -19,17 +19,17 @@ if __name__ == "__main__":
     driver.add_rating(5.0)
     print(driver.get_rating_info())
 
-    # Create StandardRide objects
+    # Mga StandardRide objects na himo namo
     NormalRide1 = StandardRide(5)
     NormalRide2 = StandardRide(10)
 
-    # Create PremiumRide objects
+    # Mga PremiumRide objects na make namo
     PremiumRide1 = PremiumRide(8, "Dubai Chewy Cookie")
     PremiumRide2 = PremiumRide(15, "Ilocos Empanada")
 
-    # Store all rides in one mixed list
+    # Mga Rides na naa sa list
     friday_night_queue = [NormalRide1, NormalRide2, PremiumRide1, PremiumRide2]
 
-    # Process the ride queue
+    # I-Process the ride queue
     dispatcher = RideDispatcher()
     dispatcher.process_ride_queue(friday_night_queue)
