@@ -8,5 +8,5 @@ class RideDispatcher:
             total_revenue += ride.calculate_fare()
             ride.complete_ride()
 
-        print(f"\nTotal Revenue for this batch: PHP {total_revenue:.2f}")
+        print(f"\nTotal Revenue for this batch: PHP {total_revenue:.2f}\n")
         return total_revenue
